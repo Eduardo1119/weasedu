@@ -10,6 +10,8 @@
 
 Si el jungla está en tu lado del mapa, la línea de ese lado puede jugar más agresivo, porque cualquier pelea es 2v1 o el jungla rival no puede entrar gratis. Como jungla, el otro lado de esto es: **avisa dónde estás** para que tus líneas sepan cuándo pueden pegar.
 
+Una guía de mid de 2026 dice lo mismo desde el lado de la línea: en el lado fuerte (donde está tu jungla) se juega alrededor de él, y en el lado débil se sobrevive solo.
+
 ## Cómo aplicarlo
 
 - Cuando estés en un lado del mapa, avísalo (ping o chat) a las líneas de ese lado.
@@ -22,3 +24,9 @@ Si el jungla está en tu lado del mapa, la línea de ese lado puede jugar más a
 ## Cómo practicarlo
 
 - Ping de posición a la línea de tu lado cada vez que cambies de mitad del mapa.
+
+## Fuentes
+
+Búsqueda web del 2026-12-18 (resúmenes del buscador).
+
+- [dodge.gg: guía de mid 2026, lado fuerte y lado débil](https://www.dodge.gg/lol/news/mid-lane-guide-2026)

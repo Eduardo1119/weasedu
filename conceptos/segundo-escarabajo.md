@@ -8,20 +8,27 @@
 
 ## Qué es
 
-Lo dejó como tema, sin desarrollarlo. Probablemente se refiere a la segunda ronda del escurridizo (scuttle), que se pelea alrededor del minuto 5–6 y conecta con [05:30](minuto-5-30.md) y con [no smitear piedras](no-smitear-piedras.md). _Interpretación mía._
+Es el **segundo escurridizo** (Rift Scuttler). En la Temporada 16, los dos primeros salen a los **2:55**, uno en cada río. Cuando mueren los dos, el siguiente reaparece **2:30 después**, de a uno, y el mapa marca de qué lado sale.
+
+Según Sheep Esports, la pelea del segundo escurridizo es el momento en que conviene llegar con el castigo mejorado. Ver [05:30](minuto-5-30.md).
 
 ## Cómo aplicarlo
 
-- Ten claro, antes de que aparezca, si vas a pelear el segundo escurridizo y de qué lado.
+- Anota a qué minuto mueren los primeros escurridizos y suma 2:30. A esa hora tienes que estar en el río que marca el mapa, con el castigo mejorado.
+- Antes de que aparezca, decide si lo vas a pelear: ¿de qué lado sale? ¿quién tiene prioridad en las líneas cercanas?
 
 ## Errores comunes
 
-- Llegar tarde al segundo escurridizo por perder tiempo en el clear.
+- Llegar tarde por perder tiempo en el clear, o sin el castigo mejorado.
 
 ## Cómo practicarlo
 
-- Anota en cada partida si conseguiste el segundo escurridizo y por qué sí o no.
+- En cada partida, anota quién se llevó el segundo escurridizo y si tenías el castigo mejorado.
 
-## Pendiente de aclarar con el coach
+## Fuentes
 
-- ¿"Escarabajo" es el escurridizo (scuttle) u otra cosa? ¿Qué espera que hagas con el segundo?
+Búsqueda web del 2026-12-18 (resúmenes del buscador).
+
+- [GameBoost: Scuttle Crab](https://gameboost.com/definitions/league-of-legends/scuttle-crab)
+- [LoL Coaching: jungle pathing](https://lol-coaching.net/blog/how-to-path-as-a-jungler-in-league-of-legends)
+- [Sheep Esports: castigo en el parche 26.2](https://www.sheepesports.com/en/articles/how-to-upgrade-smite-faster-in-patch-26-2-league-of-legends-season-1-of-2026/en)
