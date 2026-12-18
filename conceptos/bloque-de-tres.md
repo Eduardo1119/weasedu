@@ -8,21 +8,21 @@
 
 ## Qué es
 
-El coach lo nombró como tema para hablar, sin desarrollarlo. Lo más habitual es que se refiera a jungla + mid + support moviéndose juntos por el río para ganar control de zona (scuttle, visión, invades, dragón). _Esto es interpretación mía, no lo que dijo._
+El coach lo dejó como tema para hablar, sin desarrollarlo. **No encontré en la web ningún concepto de LoL que se llame así**, ni en español ni en inglés.
+
+Lo más cercano que sí está documentado: una guía de Dignitas describe a junglas de elo alto que **fuerzan prioridad junto con el mid** antes del primer dragón o del escurridizo. _No sé si es lo mismo que el bloque de tres._
 
 ## Cómo aplicarlo
 
-- Antes de moverte al río, mira si mid y support pueden llegar primero o contigo.
-- Pide el movimiento con tiempo: el bloque solo funciona si los tres llegan a la vez.
-
-## Errores comunes
-
-- Entrar solo a una zona que solo se controla de a tres.
-
-## Cómo practicarlo
-
-- En cada partida, anota una vez en que te moviste con mid y sup juntos y qué ganaron.
+Pendiente hasta que el coach lo explique.
 
 ## Pendiente de aclarar con el coach
 
-- ¿Qué es exactamente el bloque de tres y cuándo se arma?
+- ¿Qué es exactamente el bloque de tres? ¿Quiénes lo forman y cuándo se arma?
+
+## Fuentes
+
+Búsqueda web del 2026-12-18 (resúmenes del buscador).
+
+- [Dignitas: Mid Jungle Synergy](https://dignitas.gg/articles/blogs/Unknown/14014/mid-jungle-synergy-the-guide-to-2v8-victories-in-mid)
+- [Dignitas: lane priority](https://dignitas.gg/articles/the-pro-unspoken-rule-of-league-a-lane-priority-guide)

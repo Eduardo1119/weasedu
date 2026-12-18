@@ -22,6 +22,7 @@ Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 4. **Errores comunes:** lo que suelo hacer mal.
 5. **Cómo practicarlo:** ejercicios concretos para la próxima partida.
 6. **Pendiente de aclarar:** dudas para preguntarle al coach, si las hay.
+7. **Fuentes:** links de donde sale cada explicación o cifra. Lo que no tiene fuente se dice.
 
 ## Índice de conceptos
 
@@ -56,7 +57,7 @@ Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 
 ## Pendiente de aclarar con el coach
 
-Algunos conceptos tienen dudas abiertas al final de su archivo: bloque de tres, 05:30, segundo escarabajo, "Zoe" y "Camps > Lane".
+Algunos conceptos tienen dudas abiertas al final de su archivo: bloque de tres (no encontré fuente en la web), 05:30, segundo escarabajo, "Zoe" y "Camps > Lane".
 
 ## Herramientas
 

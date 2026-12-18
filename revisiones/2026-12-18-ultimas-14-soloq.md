@@ -64,6 +64,7 @@ Fechas en horario de Corea, como las entrega OP.GG.
 
 ## Para la próxima sesión de soloq
 
-1. **Meta de farm:** 7 o más de CS de jungla por minuto. Si a los 15 minutos vas por debajo de ~100 monstruos, deja de rondar líneas y limpia.
-2. **Antes de cada dragón:** ¿llegas con el support? Avísale un minuto antes.
-3. **Antes de ir a una pelea:** ¿tienes campamentos listos? Si sí, hazlos primero.
+1. **Farm:** acercarte a tu propio promedio en victorias (7.6 de CS de jungla por minuto) y no al de tus derrotas (5.9). No encontré en la web una referencia confiable para junglas de Master: las cifras publicadas son de calculadoras para Platino y Diamante ([agatasmurf](https://agatasmurf.com/lol-cs-calculator/)) o de líneas, no de jungla ([WeCoach](https://wecoach.gg/blog/article/how-to-cs-better-in-league-of-legends)).
+2. **Antes de cada dragón:** vuelve a base al menos 1 minuto antes y llega con el support ([Mobalytics](https://mobalytics.gg/blog/lol-5-best-recall-timers/)).
+3. **Segundo escurridizo:** anota a qué minuto mueren los primeros (salen a las 2:55) y suma 2:30. Ver [05:30](../conceptos/minuto-5-30.md).
+4. **Antes de ir a una pelea:** ¿tienes campamentos listos? Si sí, hazlos primero. Ver [salidas a mapa](../conceptos/salidas-a-mapa.md).
