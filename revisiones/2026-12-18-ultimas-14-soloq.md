@@ -53,7 +53,7 @@ Fechas en horario de Corea, como las entrega OP.GG.
 
 - Estuviste en 19 de las 21 kills de tu equipo (90%), pero Talon hizo el doble de campamentos.
 - El rival se llevó 3 dragones, el heraldo y los 3 larvarios. Tu equipo no hizo ningún dragón.
-- **Tu mid era Zoe.** Puede ser la partida que revisó el coach cuando dijo "la condición más importante que es Zoe" (ver [Press > Vision > Action](../conceptos/posicion-mapa-press-vision-action.md)). _Es una suposición; confírmalo con él._
+- **Tu mid era Zoe**, la "condición más importante" de la que habló el coach (ver [Press > Vision > Action](../conceptos/posicion-mapa-press-vision-action.md)).
 
 ## Otras cosas que se ven
 

@@ -8,36 +8,37 @@
 
 ## Qué es
 
-El coach no lo desarrolló, pero las guías de la Temporada 16 (2026) muestran qué pasa en ese minuto:
+Es el minuto en que conviene tener el **castigo mejorado (Unleashed Smite)** para llegar con él a la pelea del [segundo escurridizo](segundo-escarabajo.md).
 
-- **Segundo escurridizo.** Desde el parche 26.1, los dos primeros escurridizos (Rift Scuttler) salen a los **2:55**, uno en cada río. Antes salían a los 3:30, así que las guías viejas no sirven. El siguiente reaparece **2:30 después de que mueren los dos primeros**, y de a uno: el mapa marca de qué lado sale. Si los primeros mueren entre las 3:00 y las 3:20, el segundo aparece entre las **5:30 y las 5:50**. Ver [segundo escarabajo](segundo-escarabajo.md).
-- **Ruta con recall.** Una guía del parche 26.2 explica que puedes dejar el último campamento de tu clear sin hacer, volver a base a comprar y limpiarlo justo cerca del **5:30**. De ahí vas al escurridizo con el castigo ya mejorado (Unleashed Smite).
+Según una guía de Sheep Esports del parche 26.2:
 
-_La relación entre esto y lo que quiso decir el coach todavía hay que confirmarla con él._
+- El castigo se mejora alimentando a la mascota de jungla con golosinas (treats). Cada 60 segundos te dan una golosina extra.
+- Si aprovechas esa golosina extra, puedes conseguir el castigo mejorado **justo antes de que aparezca el segundo escurridizo**.
+- **La ruta:** un clear completo, después un segundo clear casi completo dejando el último campamento sin hacer, vuelta a base y ese último campamento a la vuelta. Así terminas **cerca del 5:30** con el castigo mejorado.
+- El castigo mejorado hace **400 de daño más**: según esports.gg, el castigo pasa de 600 a 1000 de daño. El jungla que llega así tiene una pequeña ventaja de tempo si hay pelea en el segundo escurridizo.
+
+**Ojo con las cifras:** las fuentes no coinciden en cuántas golosinas hacen falta (15 o 20). Desde el parche 26.12 algunas guías hablan de una misión de rol de 35 monstruos grandes. Revisa el tooltip del castigo en el juego.
 
 ## Cómo aplicarlo
 
-- Anota a qué minuto mueren los primeros escurridizos y suma 2:30: a esa hora tienes que estar en el río del lado que marca el mapa.
-- Planea el primer clear (y el recall) para llegar a ese momento con vida, con castigo y en el lado correcto.
+- Planea el clear para llegar con el castigo mejorado al segundo escurridizo, cerca del 5:30.
+- Deja el último campamento del segundo clear para después de la vuelta a base.
+- Usa la golosina extra de cada minuto: no te pases mucho tiempo sin farmear.
 
 ## Errores comunes
 
-- Llegar a 05:30 sin plan, o en el lado contrario a donde aparece el escurridizo.
-- Usar tiempos viejos (3:30) para planear el clear.
+- Llegar al segundo escurridizo sin el castigo mejorado, o tarde.
 
 ## Cómo practicarlo
 
-- Al revisar partidas, pausa en 05:30 y anota dónde estabas, si tenías castigo y quién se llevó el escurridizo.
-
-## Pendiente de aclarar con el coach
-
-- ¿El 05:30 es por el segundo escurridizo, por la ruta con recall o por otra cosa?
+- En cada partida, anota a qué minuto se te mejoró el castigo y si llegaste con él al segundo escurridizo.
 
 ## Fuentes
 
-Búsqueda web del 2026-12-18. Este entorno no pudo abrir las páginas, así que los datos vienen de los resúmenes del buscador.
+Búsqueda web del 2026-12-18 (resúmenes del buscador).
 
-- [GameBoost: Scuttle Crab, tiempos de aparición](https://gameboost.com/definitions/league-of-legends/scuttle-crab): 2:55 desde el parche 26.1, reaparición de 2:30.
-- [LoL Coaching: jungle pathing](https://lol-coaching.net/blog/how-to-path-as-a-jungler-in-league-of-legends): reaparición de 2:30 que empieza cuando mueren los dos primeros.
-- [Nerfplz: Scuttle Crab explained (noviembre 2026)](https://www.nerfplz.com/2026/11/scuttle-crab-explained-10-rules-of-only.html)
-- [Sheep Esports: cómo mejorar el castigo más rápido en el parche 26.2](https://www.sheepesports.com/de/articles/how-to-upgrade-smite-faster-in-patch-26-2-league-of-legends-season-1-of-2026/en): el último campamento cerca del 5:30 y luego el escurridizo con Unleashed Smite.
+- [Sheep Esports: cómo mejorar el castigo más rápido en el parche 26.2](https://www.sheepesports.com/en/articles/how-to-upgrade-smite-faster-in-patch-26-2-league-of-legends-season-1-of-2026/en)
+- [esports.gg: misiones de rol de 2026](https://esports.gg/news/league-of-legends/league-of-legends-2026-role-quests/)
+- [Buildzcrank: guía de jungla 2026](https://buildzcrank.com/en/blog/jungle-guide-lol-2026/)
+- [The Spike: guía de jungla para principiantes](https://www.thespike.gg/league-of-legends/beginner-guides/how-to-jungle-guide)
+- [Rift Patch Notes: Unleashed Smite](https://www.riftpatchnotes.com/lol/spell/unleashed-smite)

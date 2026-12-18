@@ -17,7 +17,7 @@ Solo se guardan los conceptos de jungla o de participación del jungla.
 Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 
 1. **Lo que dijo el coach:** sus palabras, tal cual.
-2. **Qué es:** la idea, en palabras simples (lo que es interpretación mía está marcado).
+2. **Qué es:** la idea, en palabras simples, con lo que dicen las guías.
 3. **Cómo aplicarlo:** qué hacer en partida.
 4. **Errores comunes:** lo que suelo hacer mal.
 5. **Cómo practicarlo:** ejercicios concretos para la próxima partida.
@@ -28,11 +28,11 @@ Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 
 | Tema | Concepto | Archivo |
 |------|----------|---------|
-| Macro / jungla | El bloque de tres | [bloque-de-tres.md](conceptos/bloque-de-tres.md) |
+| Macro / late game | El bloque de tres (1-3-1 después del barón) | [bloque-de-tres.md](conceptos/bloque-de-tres.md) |
 | Participación del jungla | Agresividad cuando el jungla está de nuestro lado | [agresividad-con-jungla-cerca.md](conceptos/agresividad-con-jungla-cerca.md) |
-| Early game / tiempos | 05:30 — super importante | [minuto-5-30.md](conceptos/minuto-5-30.md) |
+| Early game / tiempos | 05:30 — castigo mejorado para el segundo escurridizo | [minuto-5-30.md](conceptos/minuto-5-30.md) |
 | Early game / río | Segundo escarabajo | [segundo-escarabajo.md](conceptos/segundo-escarabajo.md) |
-| Early game / clear | No smitear piedras | [no-smitear-piedras.md](conceptos/no-smitear-piedras.md) |
+| Early game / clear | Smitear las piedras para llegar antes al escurridizo | [smitear-piedras.md](conceptos/smitear-piedras.md) |
 | Macro | Posición en el mapa: Press > Vision > Action | [posicion-mapa-press-vision-action.md](conceptos/posicion-mapa-press-vision-action.md) |
 | Objetivos | Sincronizar el turno jungla/support para el dragón | [turno-jungla-support-dragon.md](conceptos/turno-jungla-support-dragon.md) |
 | Mentalidad / macro | Control progresivo antes que oro directo | [control-progresivo-vs-oro-directo.md](conceptos/control-progresivo-vs-oro-directo.md) |
@@ -57,7 +57,7 @@ Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 
 ## Pendiente de aclarar con el coach
 
-Algunos conceptos tienen dudas abiertas al final de su archivo: bloque de tres (no encontré fuente en la web), 05:30, segundo escarabajo, "Zoe" y "Camps > Lane".
+Algunos conceptos tienen dudas abiertas al final de su archivo: bloque de tres (qué rol va en el bloque) y "Camps > Lane".
 
 ## Herramientas
 
