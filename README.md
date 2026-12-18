@@ -5,16 +5,19 @@ Conceptos que me enseñó mi coach, ordenados por tema, con cómo aplicarlos en 
 ## Mi perfil
 
 - **Cuentas (LAS):** Chonpi#0000 (Master 131 LP) · Aura mais ego#Chonp (Diamante 1, 58 LP)
-- **Rol:** _por confirmar_
+- **Rol:** jungla
 - **Campeones principales:** Graves, Jarvan IV, Dr. Mundo, Ambessa, Sylas
 
 Estadísticas completas de soloq en [`perfil.md`](perfil.md).
 
 ## Cómo está organizada
 
+Solo se guardan los conceptos de jungla o de participación del jungla.
+
 Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 
-1. **Qué es:** la idea, en palabras simples.
+0. **Lo que dijo el coach:** sus palabras, tal cual.
+1. **Qué es:** la idea, en palabras simples (lo que es interpretación mía está marcado).
 2. **Por qué importa:** qué gano si lo hago bien y qué pierdo si no.
 3. **Cómo aplicarlo:** señales en partida y qué hacer en cada caso.
 4. **Errores comunes:** lo que suelo hacer mal.
@@ -24,7 +27,19 @@ Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 
 | Tema | Concepto | Archivo |
 |------|----------|---------|
-| _por completar_ | _por completar_ | — |
+| Macro / jungla | El bloque de tres | [bloque-de-tres.md](conceptos/bloque-de-tres.md) |
+| Participación del jungla | Agresividad cuando el jungla está de nuestro lado | [agresividad-con-jungla-cerca.md](conceptos/agresividad-con-jungla-cerca.md) |
+| Early game / tiempos | 05:30 — super importante | [minuto-5-30.md](conceptos/minuto-5-30.md) |
+| Early game / río | Segundo escarabajo | [segundo-escarabajo.md](conceptos/segundo-escarabajo.md) |
+| Early game / clear | No smitear piedras | [no-smitear-piedras.md](conceptos/no-smitear-piedras.md) |
+| Macro | Posición en el mapa: Press > Vision > Action | [posicion-mapa-press-vision-action.md](conceptos/posicion-mapa-press-vision-action.md) |
+| Objetivos | Sincronizar el turno jungla/support para el dragón | [turno-jungla-support-dragon.md](conceptos/turno-jungla-support-dragon.md) |
+| Mentalidad / macro | Control progresivo antes que oro directo | [control-progresivo-vs-oro-directo.md](conceptos/control-progresivo-vs-oro-directo.md) |
+| Macro / prioridades | Lane > Objective // Camps > Lane | [prioridad-linea-objetivo-campamentos.md](conceptos/prioridad-linea-objetivo-campamentos.md) |
+| Mentalidad / macro | Salidas a mapa sin desesperarse por la pelea | [salidas-a-mapa.md](conceptos/salidas-a-mapa.md) |
+| Macro / mid game | Tempo: quién va mid y quién va side | [tempo-y-lineas.md](conceptos/tempo-y-lineas.md) |
+| Comunicación | Calls más claras en la pelea de pájaros | [calls-pelea-pajaros.md](conceptos/calls-pelea-pajaros.md) |
+| Jungla / invades | No invadir al pedo | [invadir-al-pedo.md](conceptos/invadir-al-pedo.md) |
 
 ## Temas
 
@@ -32,3 +47,7 @@ Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 - Macro (objetivos, rotaciones, visión)
 - Teamfights
 - Mentalidad y revisión de partidas
+
+## Pendiente de aclarar con el coach
+
+Algunos conceptos tienen dudas abiertas al final de su archivo: bloque de tres, 05:30, segundo escarabajo, "Zoe" y "Camps > Lane".

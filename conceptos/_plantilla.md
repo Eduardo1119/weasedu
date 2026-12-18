@@ -2,6 +2,8 @@
 
 **Tema:** fase de líneas / macro / teamfights / mentalidad
 
+## Lo que dijo el coach
+
 ## Qué es
 
 ## Por qué importa
@@ -11,3 +13,5 @@
 ## Errores comunes
 
 ## Cómo practicarlo
+
+## Pendiente de aclarar con el coach
