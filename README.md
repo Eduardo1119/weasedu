@@ -4,9 +4,11 @@ Conceptos que me enseñó mi coach, ordenados por tema, con cómo aplicarlos en 
 
 ## Mi perfil
 
-- **Rol:** _por completar_
-- **Elo:** _por completar_
-- **Campeones principales:** _por completar_
+- **Cuentas (LAS):** Chonpi#0000 (Master 131 LP) · Aura mais ego#Chonp (Diamante 1, 58 LP)
+- **Rol:** _por confirmar_
+- **Campeones principales:** Graves, Jarvan IV, Dr. Mundo, Ambessa, Sylas
+
+Estadísticas completas de soloq en [`perfil.md`](perfil.md).
 
 ## Cómo está organizada
 
