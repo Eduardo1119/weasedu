@@ -16,12 +16,12 @@ Solo se guardan los conceptos de jungla o de participación del jungla.
 
 Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 
-0. **Lo que dijo el coach:** sus palabras, tal cual.
-1. **Qué es:** la idea, en palabras simples (lo que es interpretación mía está marcado).
-2. **Por qué importa:** qué gano si lo hago bien y qué pierdo si no.
-3. **Cómo aplicarlo:** señales en partida y qué hacer en cada caso.
+1. **Lo que dijo el coach:** sus palabras, tal cual.
+2. **Qué es:** la idea, en palabras simples (lo que es interpretación mía está marcado).
+3. **Cómo aplicarlo:** qué hacer en partida.
 4. **Errores comunes:** lo que suelo hacer mal.
 5. **Cómo practicarlo:** ejercicios concretos para la próxima partida.
+6. **Pendiente de aclarar:** dudas para preguntarle al coach, si las hay.
 
 ## Índice de conceptos
 

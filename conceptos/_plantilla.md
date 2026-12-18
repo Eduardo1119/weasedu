@@ -6,8 +6,6 @@
 
 ## Qué es
 
-## Por qué importa
-
 ## Cómo aplicarlo
 
 ## Errores comunes
