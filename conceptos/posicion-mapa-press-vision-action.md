@@ -25,3 +25,4 @@ Antes de hacer algo en una zona del mapa, el orden es: **1) presión** (tener l�
 ## Pendiente de aclarar con el coach
 
 - ¿Qué significa "Zoe" aquí? ¿Era el campeón de esa partida o una sigla?
+  En la derrota con Jarvan IV del 17-12 tu mid era Zoe ([revisión](../revisiones/2026-12-18-ultimas-14-soloq.md)); puede ser esa partida.

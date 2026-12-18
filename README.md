@@ -41,6 +41,12 @@ Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 | Comunicación | Calls más claras en la pelea de pájaros | [calls-pelea-pajaros.md](conceptos/calls-pelea-pajaros.md) |
 | Jungla / invades | No invadir al pedo | [invadir-al-pedo.md](conceptos/invadir-al-pedo.md) |
 
+## Revisiones de partidas
+
+| Fecha | Revisión | Lo principal |
+|-------|----------|--------------|
+| 2026-12-18 | [Últimas 14 de soloq como jungla](revisiones/2026-12-18-ultimas-14-soloq.md) | En las derrotas: más participación en kills, menos farm y 7-17 en dragones |
+
 ## Temas
 
 - Fase de líneas (wave management, trading, recall timing)
