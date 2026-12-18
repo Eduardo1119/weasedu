@@ -15,7 +15,7 @@ Se cuentan solo las partidas de Ranked Solo/Duo jugadas de jungla. Queda fuera u
 Cuando pierdes, estás en más kills del equipo, pero haces menos campamentos y el rival se lleva los dragones. Es justo lo que marcó el coach:
 
 - [Salidas a mapa sin desesperarse por la pelea](../conceptos/salidas-a-mapa.md) ("protagonista del anime").
-- [Lane > Objective // Camps > Lane](../conceptos/prioridad-linea-objetivo-campamentos.md): con campamentos listos, hacerlos.
+- [Camps > Lane > Objective](../conceptos/prioridad-linea-objetivo-campamentos.md): la prioridad del jungla es primero los campamentos.
 - [Control progresivo antes que oro directo](../conceptos/control-progresivo-vs-oro-directo.md).
 - [Sincronizar el turno jungla/support para el dragón](../conceptos/turno-jungla-support-dragon.md): en 4 de las 6 derrotas el rival hizo 3 o 4 dragones.
 

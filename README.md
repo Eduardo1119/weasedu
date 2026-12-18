@@ -36,7 +36,7 @@ Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 | Macro | Posición en el mapa: Press > Vision > Action | [posicion-mapa-press-vision-action.md](conceptos/posicion-mapa-press-vision-action.md) |
 | Objetivos | Sincronizar el turno jungla/support para el dragón | [turno-jungla-support-dragon.md](conceptos/turno-jungla-support-dragon.md) |
 | Mentalidad / macro | Control progresivo antes que oro directo | [control-progresivo-vs-oro-directo.md](conceptos/control-progresivo-vs-oro-directo.md) |
-| Macro / prioridades | Lane > Objective // Camps > Lane | [prioridad-linea-objetivo-campamentos.md](conceptos/prioridad-linea-objetivo-campamentos.md) |
+| Macro / prioridades | Camps > Lane > Objective: la prioridad del jungla | [prioridad-linea-objetivo-campamentos.md](conceptos/prioridad-linea-objetivo-campamentos.md) |
 | Mentalidad / macro | Salidas a mapa sin desesperarse por la pelea | [salidas-a-mapa.md](conceptos/salidas-a-mapa.md) |
 | Macro / mid game | Tempo: quién va mid y quién va side | [tempo-y-lineas.md](conceptos/tempo-y-lineas.md) |
 | Comunicación | Calls más claras en la pelea de pájaros | [calls-pelea-pajaros.md](conceptos/calls-pelea-pajaros.md) |
@@ -57,7 +57,7 @@ Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 
 ## Pendiente de aclarar con el coach
 
-Algunos conceptos tienen dudas abiertas al final de su archivo: bloque de tres (qué rol va en el bloque) y "Camps > Lane".
+Queda una duda abierta al final de su archivo: en el bloque de tres, ¿qué rol va en el bloque?
 
 ## Herramientas
 
