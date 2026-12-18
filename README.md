@@ -51,3 +51,7 @@ Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 ## Pendiente de aclarar con el coach
 
 Algunos conceptos tienen dudas abiertas al final de su archivo: bloque de tres, 05:30, segundo escarabajo, "Zoe" y "Camps > Lane".
+
+## Herramientas
+
+Este repo trae en [`.mcp.json`](.mcp.json) el servidor MCP oficial de OP.GG (`https://mcp-api.op.gg/mcp`, sin API key). Las sesiones de Claude Code que se abran con este repo pueden consultar perfil, historial de partidas, detalle de partidas y meta de jungla.
