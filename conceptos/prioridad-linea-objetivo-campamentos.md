@@ -37,11 +37,11 @@ En tus datos se ve el primer error: en tus derrotas hiciste 5.9 de CS de jungla 
 
 ## Fuentes
 
-Búsqueda web del 2026-12-18 (resúmenes del buscador).
+Búsqueda web del 2026-12-18 (resúmenes del buscador). El buscador no siempre dice qué idea sale de qué página, así que la lista va sin atribuir cada punto.
 
-- [games.gg: guía de jungla (los campamentos como fuente principal de oro y experiencia; prioridad antes del objetivo)](https://games.gg/league-of-legends/guides/league-of-legends-jungle-guide/)
-- [The Spike: guía de jungla (limpiar en orden y después gank u objetivo)](https://www.thespike.gg/league-of-legends/beginner-guides/how-to-jungle-guide)
-- [Mobafire: mentalidad de jungla de Rychie (cada segundo del clear es tiempo de mapa)](https://www.mobafire.com/league-of-legends/build/rychies-jungling-mindset-589136)
+- [games.gg: guía de jungla](https://games.gg/league-of-legends/guides/league-of-legends-jungle-guide/)
+- [The Spike: guía de jungla](https://www.thespike.gg/league-of-legends/beginner-guides/how-to-jungle-guide)
+- [Mobafire: mentalidad de jungla de Rychie](https://www.mobafire.com/league-of-legends/build/rychies-jungling-mindset-589136)
 - [Dignitas: la prioridad y su importancia](https://dignitas.gg/articles/priority-and-its-importance-in-league-of-legends)
 - [Dignitas: lane priority](https://dignitas.gg/articles/the-pro-unspoken-rule-of-league-a-lane-priority-guide)
 - [Dignitas: errores de jungla ("gankear líneas perdidas")](https://dignitas.gg/articles/identifying-and-fixing-jungler-mistakes-with-dig-exyu)
