@@ -47,6 +47,7 @@ Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 | Fecha | Revisión | Lo principal |
 |-------|----------|--------------|
 | 2026-12-18 | [Últimas 14 de soloq como jungla](revisiones/2026-12-18-ultimas-14-soloq.md) | En las derrotas: más participación en kills, menos farm y 7-17 en dragones |
+| 2026-12-18 | [Xun (Naafiri), final de Worlds 2026 G2: decisiones de mapa](revisiones/2026-12-18-xun-naafiri-worlds-final-g2.md) | Clear hacia el gank, lente en la primera vuelta a base, encadenar larvas → dragón → torre, asedio tras cada barón |
 
 ## Temas
 
