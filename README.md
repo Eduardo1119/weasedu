@@ -47,6 +47,9 @@ Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 | Fecha | Revisión | Lo principal |
 |-------|----------|--------------|
 | 2026-12-18 | [Últimas 14 de soloq como jungla](revisiones/2026-12-18-ultimas-14-soloq.md) | En las derrotas: más participación en kills, menos farm y 7-17 en dragones |
+| 2026-12-18 | [Xun (Naafiri), final de Worlds 2026 G2: decisiones de mapa](revisiones/2026-12-18-xun-naafiri-worlds-final-g2.md) | Clear hacia el gank, lente en la primera vuelta a base, encadenar larvas → dragón → torre, asedio tras cada barón |
+| 2026-12-18 | [VOD reviews BTK 4-1 y 4-2: solo el jungla](revisiones/2026-12-18-vod-review-btk-jungla.md) | Segundo escurridizo con rocas a las 5:30, ward si el jungla rival no aparece a los 2:00, preguntar si se gana el 2v2, invadir en el turno correcto, la niebla es una amenaza |
+| 2026-12-18 | [Masterclass de draft (Machuki)](revisiones/2026-12-18-draft-masterclass.md) | Teoría + contexto (el contexto pesa más), lista de la compra de la comp, sacar al rival de su zona de confort |
 
 ## Temas
 
