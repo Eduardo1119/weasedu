@@ -50,6 +50,7 @@ Cada concepto tiene su propio archivo en [`conceptos/`](conceptos/) con:
 | 2026-12-18 | [Xun (Naafiri), final de Worlds 2026 G2: decisiones de mapa](revisiones/2026-12-18-xun-naafiri-worlds-final-g2.md) | Clear hacia el gank, lente en la primera vuelta a base, encadenar larvas → dragón → torre, asedio tras cada barón |
 | 2026-12-18 | [VOD reviews BTK 4-1 y 4-2: solo el jungla](revisiones/2026-12-18-vod-review-btk-jungla.md) | Segundo escurridizo con rocas a las 5:30, ward si el jungla rival no aparece a los 2:00, preguntar si se gana el 2v2, invadir en el turno correcto, la niebla es una amenaza |
 | 2026-12-18 | [Masterclass de draft (Machuki)](revisiones/2026-12-18-draft-masterclass.md) | Teoría + contexto (el contexto pesa más), lista de la compra de la comp, sacar al rival de su zona de confort |
+| 2026-12-19 | [Chonpi (Naafiri) vs Vi, Normal del 17-12: decisiones de jungla](revisiones/2026-12-19-chonpi-naafiri-vs-vi.md) | Contragank en la primera sangre gracias a la ruta, muerte por invadir sin info a las 4:34, pelea → objetivo (4-0 en dragones, 2-0 en barones), larvas regaladas 0-3, sin plan después del heraldo, visión casi nula |
 
 ## Temas
 
